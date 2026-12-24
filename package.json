@@ -1,0 +1,22 @@
+{
+  "name": "visual-3d-coin",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "lil-gui": "^0.20.0",
+    "three": "0.147.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.147.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
